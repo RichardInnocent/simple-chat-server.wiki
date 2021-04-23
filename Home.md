@@ -1,1 +1,1 @@
-Welcome to the simple-chat-server wiki!
+The Simple Chat Server 
